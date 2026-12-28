@@ -31,3 +31,7 @@ Raccolta di procedure, configurazioni e note operative per mettere in sicurezza 
 * **Spazio limitato su `ubi0:rootfs` (`~3.7M` liberi):** non salvare backup, binari temporanei o log pesanti in `/` o `/home/root`; usa `/tmp` (RAM) oppure copia i backup sul PC via `scp`.
 * **Aggiornamenti firmware:** un futuro aggiornamento OTA o manuale ripristina verosimilmente sia `/etc/init.d/{xagent,insight-brokerd,insight-configd}` sia `/etc/systemd/system/dropbear.service`.
 * **Indirizzi di esempio:** nelle guide `192.168.20.254` è usato come IP LAN di esempio del router; sostituiscilo con l'indirizzo configurato sul tuo MR5200.
+
+# Credits
+
+https://0l.de/blog/2022/06/netgear-m5-root-access/#detailed-steps
