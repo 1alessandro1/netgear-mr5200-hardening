@@ -1,0 +1,16 @@
+# /etc/systemd/system/dropbear.service
+[Unit]
+Description=Dropbear SSH server
+After=network.target
+
+[Service]
+Type=forking
+# Fase 1 (setup iniziale): login con password abilitato per installare le chiavi
+ExecStart=/usr/bin/dropbear -R -p 0.0.0.0:22
+# Fase 2 (hardening): decommentare questa riga e commentare quella sopra
+# SOLO dopo aver verificato almeno due chiavi pubbliche (es. PC + cellulare)
+# ExecStart=/usr/bin/dropbear -R -s -p 0.0.0.0:22
+PIDFile=/var/run/dropbear.pid
+
+[Install]
+WantedBy=multi-user.target

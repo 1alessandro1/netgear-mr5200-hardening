@@ -1,0 +1,12 @@
+# Binari compilati e chiavi locali
+dropbear/dropbearmulti
+*.pub
+*.key
+id_ed25519*
+id_ecdsa*
+id_rsa*
+
+# Log e backup locali
+*.log
+*.orig
+*.bak
