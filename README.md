@@ -1,4 +1,4 @@
-# Netgear MR5200 — Hardening, Dropbear statico e note tecniche
+# Netgear M5 MR5200 — Hardening, Dropbear statico e note tecniche
 
 Raccolta di procedure, configurazioni e note operative per mettere in sicurezza l'hotspot/router 5G **Netgear MR5200** (`MR5200-100EUS`, hostname `sdxprairie`).
 
